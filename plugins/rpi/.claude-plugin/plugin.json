@@ -1,0 +1,11 @@
+{
+  "name": "rpi",
+  "displayName": "RPI — Research, Plan, Implement",
+  "version": "0.1.0",
+  "description": "Research → Plan → Implement workflow: turns a plain-language product idea into research and requirements documents, a phased implementation plan, and verified code. Tuned for .NET backends.",
+  "author": {
+    "name": "Dragan"
+  },
+  "license": "MIT",
+  "keywords": ["rpi", "requirements", "planning", "research", "prd", "dotnet", "spec-driven"]
+}

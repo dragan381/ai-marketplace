@@ -1,0 +1,12 @@
+{
+  "name": "dragan-ai-tools",
+  "description": "Dragan's Claude Code plugins",
+  "owner": { "name": "Dragan" },
+  "plugins": [
+    {
+      "name": "rpi",
+      "source": "./plugins/rpi",
+      "description": "Research → Plan → Implement: idea to requirements, plan and verified code"
+    }
+  ]
+}
