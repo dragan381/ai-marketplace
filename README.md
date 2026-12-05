@@ -1,5 +1,14 @@
 # ai-tools
 
+## Tools
+
+| Guide                                            | What it covers                                     |
+| ------------------------------------------------ | -------------------------------------------------- |
+| [Claude Code setup](tools/claude-setup-guide.md) | Setup guide to setup Claude and RPI without plugin |
+| [Prompting tips](tools/rpi-kit-old/rpi-kit/)     | RPI kit for manual setup, no plugin                |
+
+## Plugins
+
 My Claude Code plugins, published as a plugin marketplace.
 
 ## Install
